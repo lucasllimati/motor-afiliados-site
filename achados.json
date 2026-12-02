@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T23:07:20+00:00",
+ "atualizado_em": "2026-12-02T11:07:54+00:00",
  "itens": [
   {
    "categoria": "Eletrônicos",
@@ -14,8 +14,8 @@
    "plataforma": "shopee",
    "preco": 13.49,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 6022,
+   "preco_em": "2026-12-02",
+   "vendas": 6098,
    "video": null
   },
   {
@@ -31,8 +31,8 @@
    "plataforma": "shopee",
    "preco": 49.9,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 1615,
+   "preco_em": "2026-12-02",
+   "vendas": 1614,
    "video": null
   },
   {
@@ -65,8 +65,8 @@
    "plataforma": "shopee",
    "preco": 44.9,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 2443,
+   "preco_em": "2026-12-02",
+   "vendas": 2490,
    "video": null
   },
   {
@@ -89,7 +89,7 @@
   {
    "categoria": "Beleza",
    "data": "2026-11-16",
-   "desconto": 67,
+   "desconto": 69,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbh1jysdwd0i68",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/1gKBa2nl31",
@@ -97,10 +97,10 @@
    "nota": 4.7,
    "numero": 72,
    "plataforma": "shopee",
-   "preco": 49.49,
-   "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 4979,
+   "preco": 46.98,
+   "preco_antes": 49.49,
+   "preco_em": "2026-12-02",
+   "vendas": 5054,
    "video": null
   },
   {
@@ -116,8 +116,8 @@
    "plataforma": "shopee",
    "preco": 14.27,
    "preco_antes": 16.99,
-   "preco_em": "2026-12-01",
-   "vendas": 1778,
+   "preco_em": "2026-12-02",
+   "vendas": 1792,
    "video": null
   },
   {
@@ -133,8 +133,8 @@
    "plataforma": "shopee",
    "preco": 22.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 3364,
+   "preco_em": "2026-12-02",
+   "vendas": 3329,
    "video": null
   },
   {
@@ -150,8 +150,8 @@
    "plataforma": "shopee",
    "preco": 31.99,
    "preco_antes": 33.99,
-   "preco_em": "2026-12-01",
-   "vendas": 8132,
+   "preco_em": "2026-12-02",
+   "vendas": 8541,
    "video": null
   },
   {
@@ -167,8 +167,8 @@
    "plataforma": "shopee",
    "preco": 24.9,
    "preco_antes": 27.9,
-   "preco_em": "2026-12-01",
-   "vendas": 1646,
+   "preco_em": "2026-12-02",
+   "vendas": 1579,
    "video": null
   },
   {
@@ -184,8 +184,8 @@
    "plataforma": "shopee",
    "preco": 34.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 1962,
+   "preco_em": "2026-12-02",
+   "vendas": 1977,
    "video": null
   },
   {
@@ -201,8 +201,8 @@
    "plataforma": "shopee",
    "preco": 29.9,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 3958,
+   "preco_em": "2026-12-02",
+   "vendas": 4040,
    "video": null
   },
   {
@@ -218,8 +218,8 @@
    "plataforma": "shopee",
    "preco": 44.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 204,
+   "preco_em": "2026-12-02",
+   "vendas": 196,
    "video": null
   },
   {
@@ -261,7 +261,7 @@
    "data": "2026-11-13",
    "desconto": 64,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg22l1lf864k12",
-   "indisponivel": true,
+   "indisponivel": false,
    "link": "https://s.shopee.com.br/Lok0NBjjE",
    "nome": "Projetor Luzes Natalino Enfeites 16 Padrões Com Tema De Natal Com Movimento Para Quarto",
    "nota": 4.8,
@@ -269,8 +269,8 @@
    "plataforma": "shopee",
    "preco": 42.99,
    "preco_antes": null,
-   "preco_em": "2026-11-22",
-   "vendas": 4046,
+   "preco_em": "2026-12-02",
+   "vendas": 4284,
    "video": null
   },
   {
@@ -284,10 +284,10 @@
    "nota": 4.8,
    "numero": 61,
    "plataforma": "shopee",
-   "preco": 16.99,
+   "preco": 16.98,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 4859,
+   "preco_em": "2026-12-02",
+   "vendas": 4807,
    "video": null
   },
   {
@@ -303,8 +303,8 @@
    "plataforma": "shopee",
    "preco": 38.63,
    "preco_antes": 39.99,
-   "preco_em": "2026-12-01",
-   "vendas": 6410,
+   "preco_em": "2026-12-02",
+   "vendas": 6640,
    "video": null
   },
   {
@@ -337,8 +337,8 @@
    "plataforma": "shopee",
    "preco": 46.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 3726,
+   "preco_em": "2026-12-02",
+   "vendas": 3688,
    "video": null
   },
   {
@@ -354,14 +354,14 @@
    "plataforma": "shopee",
    "preco": 34.97,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 6340,
+   "preco_em": "2026-12-02",
+   "vendas": 6216,
    "video": null
   },
   {
    "categoria": "Casa e cozinha",
    "data": "2026-11-12",
-   "desconto": 91,
+   "desconto": 92,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b6-msrflnne6qys46",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/906glSoWvD",
@@ -369,16 +369,16 @@
    "nota": 4.7,
    "numero": 56,
    "plataforma": "shopee",
-   "preco": 25.99,
+   "preco": 23.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 8805,
+   "preco_em": "2026-12-02",
+   "vendas": 8856,
    "video": null
   },
   {
    "categoria": "Moda",
    "data": "2026-11-12",
-   "desconto": 43,
+   "desconto": 40,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mftpfyzvikn40c",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/7fbJB0tftP",
@@ -386,10 +386,10 @@
    "nota": 4.8,
    "numero": 55,
    "plataforma": "shopee",
-   "preco": 57.0,
+   "preco": 59.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 11820,
+   "preco_em": "2026-12-02",
+   "vendas": 11950,
    "video": null
   },
   {
@@ -405,8 +405,8 @@
    "plataforma": "shopee",
    "preco": 31.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 10959,
+   "preco_em": "2026-12-02",
+   "vendas": 11020,
    "video": null
   },
   {
@@ -422,8 +422,8 @@
    "plataforma": "shopee",
    "preco": 43.3,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 4665,
+   "preco_em": "2026-12-02",
+   "vendas": 4649,
    "video": null
   },
   {
@@ -439,8 +439,8 @@
    "plataforma": "shopee",
    "preco": 33.88,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 2365,
+   "preco_em": "2026-12-02",
+   "vendas": 2311,
    "video": null
   },
   {
@@ -456,14 +456,14 @@
    "plataforma": "shopee",
    "preco": 17.76,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 4446,
+   "preco_em": "2026-12-02",
+   "vendas": 4473,
    "video": null
   },
   {
    "categoria": "Casa e cozinha",
    "data": "2026-11-12",
-   "desconto": 53,
+   "desconto": 54,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdapuoptm52q5b",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/AAIcYiaqkj",
@@ -471,10 +471,10 @@
    "nota": 4.7,
    "numero": 49,
    "plataforma": "shopee",
-   "preco": 23.49,
+   "preco": 22.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 7458,
+   "preco_em": "2026-12-02",
+   "vendas": 7374,
    "video": null
   },
   {
@@ -490,8 +490,8 @@
    "plataforma": "shopee",
    "preco": 34.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 1688,
+   "preco_em": "2026-12-02",
+   "vendas": 1709,
    "video": null
   },
   {
@@ -507,8 +507,8 @@
    "plataforma": "shopee",
    "preco": 10.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 8202,
+   "preco_em": "2026-12-02",
+   "vendas": 8261,
    "video": null
   },
   {
@@ -519,19 +519,19 @@
    "indisponivel": false,
    "link": "https://s.shopee.com.br/4VeEDPVeaz",
    "nome": "Projetor LED Natalino 16 Temas Luzes de Natal Desenhos Coloridos Rotação 270° Decoração Casa Jardim Parede Festa",
-   "nota": 4.7,
+   "nota": 4.6,
    "numero": 46,
    "plataforma": "shopee",
    "preco": 39.88,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 11013,
+   "preco_em": "2026-12-02",
+   "vendas": 11011,
    "video": null
   },
   {
    "categoria": "Casa e cozinha",
    "data": "2026-11-12",
-   "desconto": 45,
+   "desconto": 46,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/4fxePiUslM",
@@ -539,10 +539,10 @@
    "nota": 4.8,
    "numero": 45,
    "plataforma": "shopee",
-   "preco": 43.99,
+   "preco": 42.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 6486,
+   "preco_em": "2026-12-02",
+   "vendas": 6456,
    "video": null
   },
   {
@@ -558,8 +558,8 @@
    "plataforma": "shopee",
    "preco": 19.78,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 15058,
+   "preco_em": "2026-12-02",
+   "vendas": 15358,
    "video": null
   },
   {
@@ -575,8 +575,8 @@
    "plataforma": "shopee",
    "preco": 34.98,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 5451,
+   "preco_em": "2026-12-02",
+   "vendas": 5582,
    "video": null
   },
   {
@@ -592,8 +592,8 @@
    "plataforma": "shopee",
    "preco": 14.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 5864,
+   "preco_em": "2026-12-02",
+   "vendas": 5835,
    "video": null
   },
   {
@@ -609,14 +609,14 @@
    "plataforma": "shopee",
    "preco": 18.9,
    "preco_antes": 19.9,
-   "preco_em": "2026-12-01",
-   "vendas": 5363,
+   "preco_em": "2026-12-02",
+   "vendas": 5382,
    "video": null
   },
   {
    "categoria": "Beleza",
    "data": "2026-11-12",
-   "desconto": 38,
+   "desconto": 39,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-moy94uiglu6862",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/1gK1NYbpk6",
@@ -624,10 +624,10 @@
    "nota": 4.8,
    "numero": 40,
    "plataforma": "shopee",
-   "preco": 36.5,
+   "preco": 35.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 10672,
+   "preco_em": "2026-12-02",
+   "vendas": 10728,
    "video": null
   },
   {
@@ -660,8 +660,8 @@
    "plataforma": "shopee",
    "preco": 58.97,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 14352,
+   "preco_em": "2026-12-02",
+   "vendas": 14554,
    "video": null
   },
   {
@@ -728,8 +728,8 @@
    "plataforma": "shopee",
    "preco": 19.9,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 12290,
+   "preco_em": "2026-12-02",
+   "vendas": 12215,
    "video": null
   },
   {
@@ -752,7 +752,7 @@
   {
    "categoria": "Casa e cozinha",
    "data": "2026-11-12",
-   "desconto": 91,
+   "desconto": 90,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82atd2bm5f53a",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/W82O061NS",
@@ -760,10 +760,10 @@
    "nota": 4.8,
    "numero": 32,
    "plataforma": "shopee",
-   "preco": 14.99,
-   "preco_antes": 15.99,
-   "preco_em": "2026-12-01",
-   "vendas": 15581,
+   "preco": 15.89,
+   "preco_antes": null,
+   "preco_em": "2026-12-02",
+   "vendas": 15597,
    "video": null
   },
   {
@@ -796,8 +796,8 @@
    "plataforma": "shopee",
    "preco": 16.49,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 54042,
+   "preco_em": "2026-12-02",
+   "vendas": 54301,
    "video": null
   },
   {
@@ -915,14 +915,14 @@
    "plataforma": "shopee",
    "preco": 25.9,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 8298,
+   "preco_em": "2026-12-02",
+   "vendas": 8578,
    "video": null
   },
   {
    "categoria": "Esportes",
    "data": "2026-11-08",
-   "desconto": 40,
+   "desconto": 37,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mt9tda38xybn91",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/60SxTyYV3b",
@@ -930,10 +930,10 @@
    "nota": 4.8,
    "numero": 22,
    "plataforma": "shopee",
-   "preco": 29.8,
-   "preco_antes": 30.8,
-   "preco_em": "2026-12-01",
-   "vendas": 4322,
+   "preco": 34.8,
+   "preco_antes": null,
+   "preco_em": "2026-12-02",
+   "vendas": 4333,
    "video": null
   },
   {
@@ -949,8 +949,8 @@
    "plataforma": "shopee",
    "preco": 34.98,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 6550,
+   "preco_em": "2026-12-02",
+   "vendas": 6692,
    "video": null
   },
   {
@@ -964,10 +964,10 @@
    "nota": 4.9,
    "numero": 20,
    "plataforma": "shopee",
-   "preco": 55.99,
+   "preco": 66.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 5332,
+   "preco_em": "2026-12-02",
+   "vendas": 5351,
    "video": null
   },
   {
@@ -983,8 +983,8 @@
    "plataforma": "shopee",
    "preco": 44.0,
    "preco_antes": 49.0,
-   "preco_em": "2026-12-01",
-   "vendas": 4669,
+   "preco_em": "2026-12-02",
+   "vendas": 4691,
    "video": null
   },
   {
@@ -1000,14 +1000,14 @@
    "plataforma": "shopee",
    "preco": 23.95,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 8259,
+   "preco_em": "2026-12-02",
+   "vendas": 8158,
    "video": null
   },
   {
    "categoria": "Eletrônicos",
    "data": "2026-11-08",
-   "desconto": 78,
+   "desconto": 80,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/3LSCJ4mz17",
@@ -1015,10 +1015,10 @@
    "nota": 4.8,
    "numero": 17,
    "plataforma": "shopee",
-   "preco": 42.89,
-   "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 6676,
+   "preco": 40.3,
+   "preco_antes": 42.89,
+   "preco_em": "2026-12-02",
+   "vendas": 6804,
    "video": null
   },
   {
@@ -1034,8 +1034,8 @@
    "plataforma": "shopee",
    "preco": 43.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 12379,
+   "preco_em": "2026-12-02",
+   "vendas": 12730,
    "video": null
   },
   {
@@ -1051,8 +1051,8 @@
    "plataforma": "shopee",
    "preco": 29.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 5783,
+   "preco_em": "2026-12-02",
+   "vendas": 5823,
    "video": null
   },
   {
@@ -1068,8 +1068,8 @@
    "plataforma": "shopee",
    "preco": 19.9,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 8301,
+   "preco_em": "2026-12-02",
+   "vendas": 8122,
    "video": null
   },
   {
@@ -1085,14 +1085,14 @@
    "plataforma": "shopee",
    "preco": 16.0,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 20674,
+   "preco_em": "2026-12-02",
+   "vendas": 20839,
    "video": null
   },
   {
    "categoria": "Casa e cozinha",
    "data": "2026-11-07",
-   "desconto": 47,
+   "desconto": 52,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mq55654q4mbm4b",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/2BGEuvvtOM",
@@ -1100,10 +1100,10 @@
    "nota": 4.8,
    "numero": 12,
    "plataforma": "shopee",
-   "preco": 37.29,
-   "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 18008,
+   "preco": 33.91,
+   "preco_antes": 36.08,
+   "preco_em": "2026-12-02",
+   "vendas": 18854,
    "video": null
   },
   {
@@ -1136,14 +1136,14 @@
    "plataforma": "shopee",
    "preco": 21.47,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 4770,
+   "preco_em": "2026-12-02",
+   "vendas": 4767,
    "video": null
   },
   {
    "categoria": "Casa e cozinha",
    "data": "2026-11-06",
-   "desconto": 60,
+   "desconto": 55,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/80E1ree9cs",
@@ -1151,16 +1151,16 @@
    "nota": 4.8,
    "numero": 9,
    "plataforma": "shopee",
-   "preco": 39.9,
+   "preco": 44.51,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 10367,
+   "preco_em": "2026-12-02",
+   "vendas": 9958,
    "video": null
   },
   {
    "categoria": "Beleza",
    "data": "2026-11-06",
-   "desconto": 62,
+   "desconto": 65,
    "imagem": "https://cf.shopee.com.br/file/04527aa2d9d6a2e8d2b68d715f079947",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/40ht6ItJT8",
@@ -1168,16 +1168,16 @@
    "nota": 4.8,
    "numero": 8,
    "plataforma": "shopee",
-   "preco": 48.99,
+   "preco": 45.59,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 9947,
+   "preco_em": "2026-12-02",
+   "vendas": 9869,
    "video": null
   },
   {
    "categoria": "Beleza",
    "data": "2026-11-06",
-   "desconto": 60,
+   "desconto": 62,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mnqfxvmmdwjo82",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/20woid0rFr",
@@ -1185,10 +1185,10 @@
    "nota": 4.8,
    "numero": 7,
    "plataforma": "shopee",
-   "preco": 19.98,
-   "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 12237,
+   "preco": 18.98,
+   "preco_antes": 19.98,
+   "preco_em": "2026-12-02",
+   "vendas": 12288,
    "video": null
   },
   {
@@ -1204,14 +1204,14 @@
    "plataforma": "shopee",
    "preco": 99.9,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 2920,
+   "preco_em": "2026-12-02",
+   "vendas": 2566,
    "video": null
   },
   {
    "categoria": "Eletrônicos",
    "data": "2026-11-12",
-   "desconto": 45,
+   "desconto": 49,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavkx3k4v9n308",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/5q9XHfqJwS",
@@ -1219,16 +1219,16 @@
    "nota": 4.7,
    "numero": 5,
    "plataforma": "shopee",
-   "preco": 31.95,
+   "preco": 29.31,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 9572,
+   "preco_em": "2026-12-02",
+   "vendas": 9538,
    "video": "https://www.instagram.com/p/DfSC84CxYz5/"
   },
   {
    "categoria": "Outros",
    "data": "2026-11-12",
-   "desconto": 23,
+   "desconto": 15,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mutdymfnjqiq85",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/gRR8B9zQx",
@@ -1236,16 +1236,16 @@
    "nota": 4.9,
    "numero": 4,
    "plataforma": "shopee",
-   "preco": 34.65,
+   "preco": 38.25,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 10548,
+   "preco_em": "2026-12-02",
+   "vendas": 10673,
    "video": "https://www.instagram.com/p/DfRuWaBRf2L/"
   },
   {
    "categoria": "Casa e cozinha",
    "data": "2026-11-12",
-   "desconto": 67,
+   "desconto": 68,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/60SxTyq6Cw",
@@ -1255,14 +1255,14 @@
    "plataforma": "shopee",
    "preco": 28.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 17262,
+   "preco_em": "2026-12-02",
+   "vendas": 17282,
    "video": "https://www.instagram.com/p/DfQeX3Fxy5B/"
   },
   {
    "categoria": "Casa e cozinha",
    "data": "2026-11-12",
-   "desconto": 79,
+   "desconto": 80,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd48-lupf3z3a40mxf1",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/1BkKxCs6s",
@@ -1270,10 +1270,10 @@
    "nota": 4.8,
    "numero": 2,
    "plataforma": "shopee",
-   "preco": 18.69,
-   "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 12743,
+   "preco": 17.75,
+   "preco_antes": 18.69,
+   "preco_em": "2026-12-02",
+   "vendas": 12882,
    "video": "https://www.instagram.com/p/DfQYb6eSUv3/"
   },
   {
@@ -1289,8 +1289,8 @@
    "plataforma": "shopee",
    "preco": 16.9,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 9419,
+   "preco_em": "2026-12-02",
+   "vendas": 9377,
    "video": "https://www.instagram.com/p/DfOIUQBu0iR/"
   }
  ]
