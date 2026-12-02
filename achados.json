@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T11:07:54+00:00",
+ "atualizado_em": "2026-12-02T23:07:20+00:00",
  "itens": [
   {
    "categoria": "Eletrônicos",
@@ -38,7 +38,7 @@
   {
    "categoria": "Esportes",
    "data": "2026-11-17",
-   "desconto": 31,
+   "desconto": null,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mlrwa0cflmgwe4",
    "indisponivel": false,
    "link": "https://s.shopee.com.br/9zzJVMD9VQ",
@@ -46,10 +46,10 @@
    "nota": 4.7,
    "numero": 75,
    "plataforma": "shopee",
-   "preco": 31.04,
+   "preco": 45.0,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 3526,
+   "preco_em": "2026-12-02",
+   "vendas": 3573,
    "video": null
   },
   {
@@ -252,8 +252,8 @@
    "plataforma": "shopee",
    "preco": 29.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 11868,
+   "preco_em": "2026-12-02",
+   "vendas": 12044,
    "video": null
   },
   {
@@ -320,8 +320,8 @@
    "plataforma": "shopee",
    "preco": 18.99,
    "preco_antes": null,
-   "preco_em": "2026-12-01",
-   "vendas": 16020,
+   "preco_em": "2026-12-02",
+   "vendas": 16162,
    "video": null
   },
   {
