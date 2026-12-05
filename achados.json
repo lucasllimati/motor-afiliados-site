@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T11:07:51+00:00",
+ "atualizado_em": "2026-12-05T23:07:21+00:00",
  "itens": [
   {
    "categoria": "Eletrônicos",
@@ -48,7 +48,7 @@
    "plataforma": "shopee",
    "preco": 29.25,
    "preco_antes": null,
-   "preco_em": "2026-12-04",
+   "preco_em": "2026-12-05",
    "vendas": 3675,
    "video": null
   },
@@ -252,7 +252,7 @@
    "plataforma": "shopee",
    "preco": 29.99,
    "preco_antes": null,
-   "preco_em": "2026-12-04",
+   "preco_em": "2026-12-05",
    "vendas": 12587,
    "video": null
   },
@@ -320,7 +320,7 @@
    "plataforma": "shopee",
    "preco": 18.99,
    "preco_antes": null,
-   "preco_em": "2026-12-04",
+   "preco_em": "2026-12-05",
    "vendas": 16188,
    "video": null
   },
